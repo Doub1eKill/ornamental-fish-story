@@ -1,7 +1,23 @@
 # การเลี้ยงปลาสวยงาม — Cinematic Scrolling Slideshow
 
-เว็บเล่าเรื่องแบบเลื่อนหน้าจอ 9 ฉาก จากเอกสาร `กลางภาค-1.pdf` / `กลางภาค-2.pdf` (ดร. ภัทริดา เริงจิตร)
-React + TypeScript + Vite + GSAP (ScrollTrigger, @gsap/react) + lucide-react · CSS ธรรมดา · ไม่มี backend
+เว็บไซต์ให้ความรู้เรื่องการเลี้ยงปลาสวยงาม เล่าเรื่องผ่าน 9 ฉากที่เคลื่อนไหวตามการเลื่อนหน้าจอ
+ตั้งแต่ลักษณะและอวัยวะของปลา กลุ่มปลาที่นิยมเลี้ยง พรรณไม้น้ำ ไปจนถึงการจัดตู้
+เนื้อหาเรียบเรียงจากเอกสารประกอบการเรียน `กลางภาค-1.pdf` / `กลางภาค-2.pdf` (ดร. ภัทริดา เริงจิตร)
+
+**Live Demo:** <https://doub1ekill.github.io/ornamental-fish-story/>
+
+**เทคโนโลยี:** React + TypeScript + Vite + GSAP (ScrollTrigger, @gsap/react) + lucide-react · CSS ธรรมดา · ไม่มี backend · deploy ด้วย GitHub Actions → GitHub Pages
+
+![ฉากเปิด: การเลี้ยงปลาสวยงาม](screenshots/hero.jpg)
+
+| กลุ่มปลาที่นิยมเลี้ยง (การ์ดเลื่อนแนวนอน) | การจัดตู้ (image sequence + กรอบโซน) | มือถือ |
+|---|---|---|
+| ![ฉาก 04 กลุ่มปลาสวยงาม](screenshots/tropical-fish.jpg) | ![ฉาก 07 การจัดตู้](screenshots/aquascape.jpg) | <img src="screenshots/mobile-fish-cards.jpg" alt="ฉาก 04 บนมือถือ" width="200"> |
+
+**จุดเด่น**
+- Animation ผูกกับการเลื่อน (scroll-linked) ทั้ง image sequence บน canvas, parallax และ pin ฉาก ทำงานได้ทั้งเลื่อนลงและย้อนขึ้น
+- Layout แยก desktop / มือถือ และรองรับ `prefers-reduced-motion`
+- Lighthouse desktop 100 ทุกหมวด · Accessibility 100 ทั้ง desktop และมือถือ (รายละเอียดด้านล่าง)
 
 ## ติดตั้งเครื่องมือ (ครั้งแรก)
 
