@@ -6,18 +6,21 @@
 
 **Live Demo:** <https://doub1ekill.github.io/ornamental-fish-story/>
 
+> **หมายเหตุ: ทำไว้สำหรับหน้าจอ PC / โน้ตบุ๊ก (แนวนอน) เท่านั้น**
+> ยังไม่ได้ทำเวอร์ชันแนวตั้งสำหรับมือถือ แนะนำให้เปิดดูบนคอมพิวเตอร์
+
 **เทคโนโลยี:** React + TypeScript + Vite + GSAP (ScrollTrigger, @gsap/react) + lucide-react · CSS ธรรมดา · ไม่มี backend · deploy ด้วย GitHub Actions → GitHub Pages
 
 ![ฉากเปิด: การเลี้ยงปลาสวยงาม](screenshots/hero.jpg)
 
-| กลุ่มปลาที่นิยมเลี้ยง (การ์ดเลื่อนแนวนอน) | การจัดตู้ (image sequence + กรอบโซน) | มือถือ |
-|---|---|---|
-| ![ฉาก 04 กลุ่มปลาสวยงาม](screenshots/tropical-fish.jpg) | ![ฉาก 07 การจัดตู้](screenshots/aquascape.jpg) | <img src="screenshots/mobile-fish-cards.jpg" alt="ฉาก 04 บนมือถือ" width="200"> |
+| กลุ่มปลาที่นิยมเลี้ยง (การ์ดเลื่อนแนวนอน) | การจัดตู้ (image sequence + กรอบโซน) |
+|---|---|
+| ![ฉาก 04 กลุ่มปลาสวยงาม](screenshots/tropical-fish.jpg) | ![ฉาก 07 การจัดตู้](screenshots/aquascape.jpg) |
 
 **จุดเด่น**
 - Animation ผูกกับการเลื่อน (scroll-linked) ทั้ง image sequence บน canvas, parallax และ pin ฉาก ทำงานได้ทั้งเลื่อนลงและย้อนขึ้น
-- Layout แยก desktop / มือถือ และรองรับ `prefers-reduced-motion`
-- Lighthouse desktop 100 ทุกหมวด · Accessibility 100 ทั้ง desktop และมือถือ (รายละเอียดด้านล่าง)
+- รองรับ `prefers-reduced-motion` (ปิด animation ให้ผู้ที่ตั้งค่าลดการเคลื่อนไหวไว้)
+- Lighthouse desktop 100 ทุกหมวด (รายละเอียดด้านล่าง)
 
 ## ติดตั้งเครื่องมือ (ครั้งแรก)
 
@@ -140,7 +143,8 @@ Mobile: LCP 4.2–4.4s / FCP 2.5–2.7s / CLS 0.002 · โหลดตอนเ�
 - [x] Animation ทำงานทั้งเลื่อนลงและย้อนกลับขึ้น
 - [x] ไม่มี error ใน console
 - [x] ไม่มี ScrollTrigger ซ้ำ/ค้างเมื่อ component ถูกสร้างใหม่ (useGSAP + matchMedia revert, ทดสอบใน StrictMode)
-- [x] Layout ใช้งานได้บน desktop และ mobile
+- [x] Layout ใช้งานได้บน desktop
+- [ ] Layout แนวตั้งสำหรับมือถือ — ยังไม่ได้ทำ (ดูหมายเหตุต้นไฟล์)
 - [x] รองรับ `prefers-reduced-motion`
 - [x] รูปภาพโหลดได้จริงและมี alt text
 - [x] `npm run build` สำเร็จ
